@@ -187,7 +187,8 @@ def footer(prefix, pg, slug):
 
 
 # ------------------------------------------------------------------ content
-SERVICES = [
+def services():
+    return [
     ("start-up", L("Business start-up", "創業"),
      L("Sole trader, partnership or limited company: the set-up, the registrations and a first-year plan.",
        "自僱、合夥定有限公司：成立、各項登記，及第一年的計劃。"),
@@ -218,13 +219,13 @@ SERVICES = [
        "我們不銷售任何金融產品，只會為你轉介相熟的獨立理財顧問。"),
      [L("Pension schemes and auto-enrolment", "退休金計劃及自動加入"), L("Life assurance", "人壽保險"),
       L("ISAs and investments", "ISA 及投資"), L("Retirement planning", "退休規劃")]),
-]
+    ]
 
 
 def services_grid(pg):
     cards = "".join(
         f'''<li class="svc"><a href="{pg}services.html#{sid}"><span class="svc-n">{i + 1:02d}</span><h3>{t}</h3><p>{d}</p></a></li>'''
-        for i, (sid, t, d, _) in enumerate(SERVICES)
+        for i, (sid, t, d, _) in enumerate(services())
     )
     return f'<ul class="svc-grid">{cards}</ul>'
 
@@ -386,7 +387,7 @@ def home(prefix, pg):
 
 def services_page(prefix, pg):
     blocks = ""
-    for i, (sid, t, d, items) in enumerate(SERVICES):
+    for i, (sid, t, d, items) in enumerate(services()):
         lis = "".join(f"<li>{x}</li>" for x in items)
         blocks += f'''<section class="svc-block" id="{sid}" aria-labelledby="h-{sid}">
   <span class="svc-n">{i + 1:02d}</span>
@@ -418,7 +419,7 @@ def services_page(prefix, pg):
 
 
 def contact_page(prefix, pg):
-    opts = "".join(f"<option>{t}</option>" for _, t, _, _ in SERVICES)
+    opts = "".join(f"<option>{t}</option>" for _, t, _, _ in services())
     return f'''<section class="page-head">
   <div class="wrap">
     <h1>{L("Visit &amp; contact", "到訪及聯絡")}</h1>
