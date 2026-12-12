@@ -43,7 +43,7 @@ python3 _build/routes.py    # 重新計算車站步行路線（routing.openstree
 
 | 資料 | 來源 |
 | --- | --- |
-| 特許公認會計師及註冊核數師；1997 年成立；為各類企業及個人提供賬目、稅務、商業顧問 | chanandco.com/about-us（搜尋摘要） |
+| 特許公認會計師及註冊核數師；1997 年成立；客戶行業：餐飲、專業人士、服務業、建築業、製造業、零售業 | chanandco.com/about-us（用戶截圖，2026-12-12） |
 | 地址 Golden Cross House, 8 Duncannon Street, London WC2N 4JF；電話 02074382021；電郵 john@chanandco.com | chanandco.com/contact-us（搜尋摘要） |
 | 六項服務及內容（創業、合規/審計、顧問及系統、投資及退休金〔不銷售產品，轉介獨立顧問〕、支援/管理賬目、稅務） | chanandco.com/services/*（搜尋摘要） |
 | Mr John Chan FCCA，ACCA，法定核數師，Chan & Co 東主 | auditregister.org.uk |

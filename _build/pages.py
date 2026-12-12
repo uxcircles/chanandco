@@ -10,7 +10,7 @@ import os
 
 BUILD = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BUILD)
-V = "5"  # cache-bust: bump on every CSS/JS change
+V = "6"  # cache-bust: bump on every CSS/JS change
 
 LANG = "en"
 
@@ -348,6 +348,7 @@ def home(prefix, pg):
         <li><strong>{L("Audit", "審計")}</strong>{L("Registered statutory auditor", "註冊法定核數師")}</li>
         <li><strong>WC2N</strong>{L("Two minutes from Charing Cross", "距查令十字站兩分鐘")}</li>
       </ul>
+      <p class="sectors"><span>{L("Clients include", "客戶行業")}</span>{L("Catering · The professions · Service businesses · Construction · Manufacturing · Retail", "餐飲 · 專業人士 · 服務業 · 建築業 · 製造業 · 零售業")}</p>
     </div>
     <figure class="about-photo">
       {img("golden-cross-trafalgar", L("The long stone front of Golden Cross House, seen from Trafalgar Square", "從特拉法加廣場望向 Golden Cross House 的長長石砌外牆"), 1024, 683, prefix=prefix)}
