@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<rect width="800" height="560" fill="#eee8dc"/>
+<rect x="60" y="150" width="230" height="190" fill="#d9e2d2"/>
+<text x="175" y="250" text-anchor="middle" font-size="18" font-weight="700" fill="#4a524f">Trafalgar Square</text>
+<path d="M290 300 C 420 320, 560 360, 760 440" stroke="#fff" stroke-width="26" fill="none"/>
+<path d="M290 230 L 560 250 L 760 300" stroke="#fff" stroke-width="18" fill="none"/>
+<path d="M330 262 L 520 252 L 540 318 Z" fill="#1f3d36" stroke="#d1a447" stroke-width="4" stroke-linejoin="round"/>
+<text x="430" y="226" text-anchor="middle" font-size="16" fill="#4a524f">Duncannon Street</text>
+<text x="640" y="430" font-size="16" fill="#4a524f" transform="rotate(20 640 430)">Strand</text>
+<rect x="560" y="380" width="150" height="120" fill="#e2dacb" stroke="#cfc5b2"/>
+<text x="635" y="530" text-anchor="middle" font-size="15" font-weight="700" fill="#17201d">Charing Cross ⇄</text>
+<rect x="420" y="290" width="150" height="34" fill="#1f3d36"/>
+<text x="495" y="313" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Chan &amp; Co</text>
+</svg>
