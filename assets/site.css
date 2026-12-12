@@ -172,7 +172,7 @@ figcaption { font-size: 16px; color: var(--ink-2); margin-top: 8px; }
 .col dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 .col dd.tot { font-weight: 700; }
 .verdict { grid-column: 1 / -1; margin: 4px 0 0; font-size: 1.1rem; color: #fff; }
-.est-note { color: #d3ddd9; font-size: 16px; margin-top: 32px; margin-bottom: 0; max-width: 60em; }
+.est-note { color: #d3ddd9; font-size: 16px; margin-top: 32px; margin-bottom: 0; }
 
 /* ---- about ---- */
 .about-in { display: grid; grid-template-columns: 1fr 1.1fr; grid-template-areas: "year photo" "copy photo"; gap: 8px clamp(28px, 5vw, 72px); align-items: end; }
